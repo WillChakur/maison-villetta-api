@@ -1,0 +1,13 @@
+[project]
+name = "maison-villetta-api"
+version = "0.1.0"
+description = "API desenvolvida para ajudar no gerenciamento de locação nas pousadas da família"
+readme = "README.md"
+requires-python = ">=3.13"
+authors = "William"
+dependencies = [
+    "fastapi>=0.168.4",
+    "psycopg>=3.3.10",
+    "pytest>=9.2.0",
+    "uvicorn>=0.58.0",
+]

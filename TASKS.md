@@ -18,10 +18,10 @@ Detalhes de cada item em [docs/01-api-reservas-python-postgresql.md](docs/01-api
 
 ## PR1. Esqueleto Docker, esquema PostgreSQL com GiST e CI
 
-- [ ] Criar branch `pr1-esqueleto`
-- [ ] `pyproject.toml` com FastAPI, uvicorn, psycopg (pool), pytest (`uv init` / `uv add`)
-- [ ] `Dockerfile` baseado em `python:3.13-slim`
-- [ ] `docker-compose.yml` com serviços `db` (`postgres:18-alpine`, healthcheck) e `api`
+- [X] Criar branch `pr1-esqueleto`
+- [X] `pyproject.toml` com FastAPI, uvicorn, psycopg (pool), pytest (`uv init` / `uv add`)
+- [X] `Dockerfile` baseado em `python:3.13-slim`
+- [X] `docker-compose.yml` com serviços `db` (`postgres:18-alpine`, healthcheck) e `api`
 - [ ] `sql/001_esquema.sql` idempotente (extensão `btree_gist`, enums, `ocupacoes`, `fontes_calendario`)
 - [ ] `src/reservas/config.py` lendo variáveis de ambiente
 - [ ] `src/reservas/db.py` com pool de conexões e aplicação do esquema na inicialização
